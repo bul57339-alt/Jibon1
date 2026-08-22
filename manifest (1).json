@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Jibon Tailor",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Jibon Tailor",
+  "start_url": "/",
+  "theme_color": "#0d5c51",
+  "id": "jibon-tailor",
+  "description": "Jibon Tailor Management System"
+}
