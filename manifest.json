@@ -3,11 +3,23 @@
   "dir": "ltr",
   "display": "standalone",
   "name": "Jibon Tailor",
+  "short_name": "Jibon Tailor",
   "orientation": "any",
   "scope": "/",
-  "short_name": "Jibon Tailor",
   "start_url": "/",
   "theme_color": "#0d5c51",
   "id": "jibon-tailor",
-  "description": "Jibon Tailor Management System"
+  "description": "Jibon Tailor Management System",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
